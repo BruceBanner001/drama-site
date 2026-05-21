@@ -1,0 +1,17 @@
+.user-review h2{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.user-review .heart-icon{
+    stroke: none;
+    fill: rgb(224, 12, 12);
+    width: 27px;
+    height: auto;
+}
+.user-review p{
+    font-size: 15px;
+}
+.user-review{
+    background-color: var(--drama-details-highlight) !important;
+}

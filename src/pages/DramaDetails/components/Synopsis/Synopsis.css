@@ -1,0 +1,4 @@
+.synposis p {
+    font-size: var(--font-lg-cnt);
+    color: var(--drama-details-txt-color);
+}

@@ -1,0 +1,102 @@
+:root {
+  --cards__show-type-color: #e74c3c;
+  --cards__country-color: #02557f;
+  --footer-highlighter: #f1a809;
+  --top10-border: rgb(54, 51, 51);
+  --font-color:  #c2bebe;
+  --body-padding: 17px;
+  
+  --dark__dark : #000000;
+  --dark__medium : rgba(59, 58, 58, 0.37);
+  --dark__light : #333333;
+  --drama-details-highlight: rgb(117, 163, 47);
+  --drama-details-txt-color: #d3d6d6;
+  --drama-details-btn-border: #777676;
+  /* Font Size */
+  --fs-esm: 0.5rem;
+  --fs-sm: 0.75rem;
+  --fs-md: 1rem;
+  --fs-lg: 1.2rem;
+
+  /* Font Size in px */
+  --font-sm-btn: 14px;
+  --font-md-txt: 14.5px;
+  --font-lg-cnt: 15px;
+
+}
+
+/* Box Sizing */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  /* outline: 1px solid red; */
+}
+
+/* Removing Default Margin and Padding */
+h1,
+h2,
+h3,
+p {
+  margin: 0;
+}
+h2,
+h3,
+h4 {
+  font-family: "Poppins", sans-serif;
+}
+
+ul {
+  padding: 0;
+  list-style: none;
+}
+
+/* Base Font */
+
+body {
+  line-height: 1.5;
+  /* The browser checks Inter first, then falls back to Noto for missing Asian scripts */
+
+  font-family:
+    "Inter", /* 1st Priority */
+    "Noto Sans KR", /* Priority Asian Fallback (K-Dramas) */
+    "Noto Sans SC", /* Simplified Chinese */
+    "Noto Sans TC", /* Traditional Chinese */
+    "Noto Sans JP", /* Japanese */
+    "Noto Sans Thai", /* Thai */
+    "Noto Sans Tamil", /* Regional / Localized Text */
+    system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, /* System Native Fallbacks */
+    sans-serif; /* Final generic fallback */
+  font-size: clamp(0.9rem, 1vw, 1.var(--fs-md));
+}
+
+/* By Default Dark Theme */
+.content,
+.footer {
+  background-color: black;
+  /* background-color: #111827; */
+  color: white;
+}
+
+/* image */
+img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+/* Button Reset */
+button {
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+
+/* Link Reset */
+a {
+  color: inherit;
+  text-decoration: none;
+}

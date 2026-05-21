@@ -1,0 +1,57 @@
+.show-header__left {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding: 10px;
+}
+.poster {
+  width: 200px;
+  aspect-ratio: 2 / 3;
+}
+.show-header__right {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 10px 0;
+}
+.poster img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+}
+.basic-info {
+  display: flex;
+  gap: 5px;
+  width: 50%;
+  padding: 5px;
+  align-items: center;
+  margin-top: 5px;
+  color: var(--drama-details-txt-color);
+}
+.show-header .btn {
+  width: 100%;
+  display: inline-flex;
+  gap: 10px;
+  font-size: var(--font-sm-btn);
+  flex-wrap: wrap;
+  margin: 10px 0;
+  height: fit-content;
+}
+.show-header .btn li {
+  border: 1px solid var(--drama-details-btn-border);
+  padding: 5px;
+  border-radius: 10px;
+}
+
+/* Tablet View 768px - 991px */
+
+@media (min-width: 768px) {
+  .show-header {
+    display: flex;
+    gap: 10px;
+    align-items: flex-start;
+  }
+  .show-header__left {
+    width: fit-content;
+  }
+}

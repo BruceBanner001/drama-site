@@ -1,0 +1,13 @@
+.progress-bar-container{
+    margin-top: 10px;
+}
+.progress-bar-header{
+    display: flex;
+    justify-content: space-between;
+    /* border: 1px solid red; */
+    margin-bottom: 6px;
+}
+.bar{
+    border-radius: 6px;
+    height: 12px;
+}

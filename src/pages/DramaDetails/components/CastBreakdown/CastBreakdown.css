@@ -1,0 +1,13 @@
+.cast-breakdown-header{
+    display: flex;
+    justify-content: space-between ;
+}
+.cast-breakdown-header div{
+    display: flex;
+    gap: 6px;
+    align-items: center;
+    font-size: var(--header-font-size);
+}
+.cast-breakdown-header .cast-icon{
+    width: 25px !important;
+}

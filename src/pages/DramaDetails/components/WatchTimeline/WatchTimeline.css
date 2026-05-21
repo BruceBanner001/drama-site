@@ -1,0 +1,71 @@
+.watch-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.watch-timeline .rat {
+  border: none !important;
+  font-weight: bold;
+}
+.rewatch-count {
+  border: 1px solid rgb(184, 107, 107);
+  width: fit-content;
+  display: flex;
+  gap: 5px;
+  height: 40px;
+  align-items: center;
+  padding: 10px;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+.rewatch-count span:nth-child(3),
+.watch-timeline__middle,
+.watch-timeline__bottom {
+  color: var(--drama-details-txt-color);
+}
+
+.watch-timeline__middle {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.watch-timeline__bottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 20px;
+}
+.rewatch-item {
+  border: 1px solid goldenrod;
+  width: 120px;
+  padding: 13px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-radius: 12px;
+  /* background: linear-gradient(180deg, #91927b 0%, #c24a04 100%); */
+  background: linear-gradient(0deg, #db6200, #ca8547);
+}
+.watch-timeline .icons {
+  width: 20px !important;
+}
+.watch-timeline .highlight,
+.rewatch-date {
+  font-weight: 700;
+  color: #fff;
+}
+
+/* Tablet View 768px - 991px */
+
+@media (min-width: 768px) {
+  .watch-timeline__top,
+  .watch-timeline__middle {
+    display: flex;
+    justify-content: space-between;
+    flex-direction: row;
+  }
+  .watch-timeline__bottom {
+    justify-content: flex-start;
+  }
+}

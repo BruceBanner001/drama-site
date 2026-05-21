@@ -1,0 +1,89 @@
+/* Mobile View 0px - 767px*/
+
+.current-drama-count {
+  font-size: 1rem;
+  margin-bottom: 10px;
+}
+.main-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+.drama-cards {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 25px 12px;
+  padding: 1vw;
+  background-color: var(--dark__medium);
+}
+
+.navigation button{
+  border: 1px solid red;
+  color: inherit;
+  font-size: larger;
+}
+.main-section .navigation{
+  display: flex;
+  justify-content: space-between;
+}
+
+.top10-favourite {
+  background-color: var(--dark__medium);
+  /* background-color: var(--dark__light); */
+}
+.top10-favourite__header {
+  display: flex;
+  align-items: center;
+  font-size: 4.2vw;
+}
+.trophy-icon {
+  --width: 6vw;
+  width: var(--width);
+  height: var(--width);
+}
+.top10-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* Tablet View 768px - 991px */
+
+@media (min-width: 768px) {
+  .drama-cards {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Small Laptop  992px - UP*/
+
+@media (min-width: 992px) {
+  .main-section {
+    grid-template-columns: 7fr 3fr;
+    align-items: start;
+  }
+  .drama-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+  .top10-favourite__header {
+    border-bottom: 1px solid black;
+  }
+  .trophy-icon {
+    --width: 20px;
+    /* border: 2px solid red; */
+    margin-left: 10px;
+    width: var(--width);
+    height: var(--width);
+  }
+  .top10-favourite__title {
+    font-size: 18px;
+    /* border: 1px solid blue; */
+  }
+}
+
+/* Large Desktop */
+@media(min-width:1200px){
+  .drama-cards{
+    grid-template-columns: repeat(5, 1fr);
+  }
+}

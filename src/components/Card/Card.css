@@ -1,0 +1,142 @@
+/* Mobile View 0px - 767px */
+
+.card {
+  background-color: var(--dark__light);
+  /* padding-bottom: 6%; */
+  padding-bottom: clamp(8px, 1vw, 16px);
+  border-radius: 2vw;
+  height: fit-content;
+}
+.card img {
+  object-fit: cover;
+  border-radius: 2vw 2vw 0 0;
+  width: 100%;
+  aspect-ratio: 2 / 3;
+}
+.card__top {
+  position: relative;
+  font-size: clamp(var(--fs-sm), calc(var(--fs-esm) + 1vw), 1.var(--fs-md));
+  color: white;
+}
+.card__top span {
+  border-radius: 16%;
+  padding: 1.4%;
+}
+.card__country {
+  position: absolute;
+  top: 0.7em;
+  left: 0.7em;
+  background-color: var(--cards__country-color);
+}
+.card__show-type {
+  position: absolute;
+  top: 0.7em;
+  right: 0.7em;
+  background-color: var(--cards__show-type-color);
+}
+.card__status {
+  position: absolute;
+  left: 0.7em;
+  bottom: 0.7em;
+  background: linear-gradient(
+    180deg,
+    rgba(0, 0, 0, 0) 0%,
+    rgba(0, 0, 0, 0.6) 30%,
+    rgba(0, 0, 0, 0.8) 60%,
+    rgba(0, 0, 0, 0.7) 100%
+  );
+}
+
+.card__middle {
+  margin: 5px 10px 5px;
+  /* border: 1px solid red; */
+}
+
+.card__show-name {
+  font-size: clamp(var(--fs-md), 3vw, 1.5rem);
+  color: #fff;
+}
+.card__bottom {
+  /* border: 1px solid red; */
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin: 5px 10px 10px;
+}
+.card__star-rating {
+  display: inline-flex;
+  align-items: center;
+  width: 58px;
+  gap: 6%;
+  background-color: rgb(77, 133, 77);
+  padding: 2%;
+  border-radius: 0.4rem;
+}
+.card__star-rating span {
+  line-height: 1;
+}
+.star-icon {
+  width: var(--fs-md);
+  height: fit-content;
+  fill: rgb(255, 217, 0);
+}
+.card__rating {
+  font-weight: bold;
+}
+.card__released-year {
+  color: #b4a2a2;
+  font-weight: bold;
+}
+.card__rating,
+.card__released-year {
+  font-size: 0.95rem;
+}
+
+/* Tablet View 768px - 991px */
+
+@media (min-width: 768px) {
+  .card__top {
+    font-size: clamp(var(--fs-md), calc(var(--fs-esm) + 1vw), var(--fs-lg));
+  }
+  .card__show-name {
+    font-size: clamp(1.3rem, calc(0.9rem + 1vw), 1.6rem);
+  }
+  .card__star-rating {
+    width: clamp(62px, calc(55px + 2vw), 72px);
+  }
+  .star-icon {
+    width: 1.5rem;
+  }
+  .card__rating,
+  .card__released-year {
+    font-size: clamp(1.05rem, calc(0.8rem + 1vw), var(--fs-lg));
+  }
+}
+
+/* Small Laptop  992px - UP*/
+
+@media(min-width:992px){
+  .card{
+    --border-radius-for-card: clamp(12px, 1vw, 16px);
+    border-radius: var(--border-radius-for-card);
+    cursor: pointer;
+  }
+  .card img{
+    border-radius: var(--border-radius-for-card) var(--border-radius-for-card) 0 0;
+  }
+  .card__top{
+    font-size: 0.65rem;
+  }
+  .card__show-name{
+    font-size: 0.85rem;
+  }
+  .card__rating, .card__released-year{
+    font-size: 0.7rem;
+  }
+  .star-icon{
+    width: 0.9rem;
+  }
+  .card__star-rating{
+    width: 45px;
+  }
+}

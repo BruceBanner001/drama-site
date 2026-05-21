@@ -1,0 +1,119 @@
+.drama-details {
+  --gap: 20px;
+  --header-font-size: 1.6em;
+
+  padding: var(--body-padding);
+  font-size: 12px;
+}
+.current-tab {
+  font-weight: bold;
+  border-bottom: 2px solid grey;
+}
+.drama-content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+.drama-content__left > div{
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+.drama-content__right {
+  display: flex;
+  flex-direction: column;
+  gap: var(--gap);
+}
+
+.drama-details .icons {
+  stroke: rgb(212, 94, 94);
+  width: 14px;
+  height: auto;
+}
+.drama-details .drama-details-heading {
+  font-size: var(--header-font-size);
+  border-left: 2px solid orange;
+  padding-left: 9px;
+  margin: 10px 0;
+}
+.drama-details-section,
+.cast-container {
+  background-color: var(--dark__medium);
+  padding: 15px;
+  border-radius: 10px;
+}
+.drama-details__header .title {
+  font-size: 22px;
+  font-weight: bold;
+  /* border: 1px solid green; */
+}
+
+.drama-details__header .my-rating {
+  /* border: 1px solid yellow; */
+  display: flex;
+  align-items: center;
+  font-size: 19px;
+  width: fit-content;
+  padding: 10px;
+  margin: 20px 0;
+  background-color: var(--drama-details-highlight);
+  border-radius: 15px;
+}
+.my-rating .rt {
+  font-weight: bold;
+  font-size: 21px;
+}
+.my-rating .star-icon {
+  width: 20px;
+  height: auto;
+}
+
+.drama-details nav ul {
+  /* border: 1px solid red; */
+  display: flex;
+  /* justify-content: space-evenly; */
+  font-size: var(--fs-lg);
+  margin: 20px 0;
+}
+.drama-details__navigation li {
+  width: 50%;
+  text-align: center;
+  padding: 10px;
+}
+
+/* Tablet View 768px - 991px */
+
+@media (min-width: 768px) {
+  .drama-content {
+    flex-direction: row;
+    align-items: flex-start;
+  }
+  .drama-content__left {
+    flex: 6;
+  }
+  .drama-content__right {
+    flex: 4;
+  }
+  .drama-details__header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .drama-details__header .my-rating {
+    margin: 0;
+  }
+}
+
+/* Small Laptop  992px - UP*/
+
+@media (min-width: 992px) {
+  .drama-content__left {
+    flex: 7;
+  }
+  .drama-content__right {
+    flex: 3;
+  }
+  .drama-details__navigation li{
+    cursor: pointer;
+  }
+}
